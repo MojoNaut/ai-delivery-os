@@ -1,0 +1,26 @@
+name: Bug report
+description: Report an issue or inconsistency in prompts/playbooks
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What’s wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Repro / example prompt
+      description: Provide a minimal example prompt and the bad output.
+    validations:
+      required: false
